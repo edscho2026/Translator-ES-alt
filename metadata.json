@@ -1,0 +1,8 @@
+{
+  "name": "Live Translator",
+  "description": "A real-time voice translator app using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
